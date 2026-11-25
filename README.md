@@ -154,6 +154,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Acoustic Content Overlay](https://apis.io/overlays/acoustic/acoustic-content-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Acoustic API Rules](https://apis.io/rules/acoustic/acoustic-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -174,6 +180,12 @@ Published request limits.
 
 - [Acoustic Rate Limits](https://apis.io/rate-limits/acoustic/acoustic-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Acoustic Finops](https://apis.io/finops/acoustic/acoustic-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -193,18 +205,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 65.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 68.6** — exemplar · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 52.4 |
-| Contract governance | 4.5 |
-| Operational transparency | 65.8 |
+| Discoverability | 75.0 |
+| Contract quality | 56.9 |
+| Contract governance | 18.2 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 78.0 |
-| Access clarity | 85.5 |
+| Access clarity | 89.4 |
 
-**Agent readiness 52.8** — agent-ready (gated down from agent-native)
+**Agent readiness 51.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -229,8 +241,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 25.0** — Telecommunications
+**Regulatory alignment 20.0** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/acoustic/](https://apis.io/providers/acoustic/).
 
